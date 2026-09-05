@@ -11,6 +11,10 @@ permissions:
   contents: read
   issues: write
 
+concurrency:
+  group: parrot-issues-import
+  cancel-in-progress: true
+
 jobs:
   import-issues:
     runs-on: ubuntu-latest
@@ -26,6 +30,8 @@ jobs:
           import json
           import os
           import re
+          import time
+          import urllib.error
           import urllib.request
 
           repo = os.environ["GH_REPOSITORY"]
@@ -36,7 +42,6 @@ jobs:
               text = f.read()
 
           text = text.split("# Suggested GitHub Labels", 1)[0]
-
           heading = re.compile(r"^## (P\d+-\d+) — (.+)$", re.MULTILINE)
           matches = list(heading.finditer(text))
           planned = []
@@ -62,12 +67,24 @@ jobs:
 
           def request(method, url, payload=None):
               data = json.dumps(payload).encode("utf-8") if payload is not None else None
-              req = urllib.request.Request(url, data=data, headers=headers, method=method)
-              with urllib.request.urlopen(req) as response:
-                  raw = response.read().decode("utf-8")
-                  return json.loads(raw) if raw else None
+              for attempt in range(8):
+                  req = urllib.request.Request(url, data=data, headers=headers, method=method)
+                  try:
+                      with urllib.request.urlopen(req) as response:
+                          raw = response.read().decode("utf-8")
+                          result = json.loads(raw) if raw else None
+                          if method in {"POST", "PATCH"}:
+                              time.sleep(1.0)
+                          return result
+                  except urllib.error.HTTPError as exc:
+                      if exc.code not in (403, 429) or attempt == 7:
+                          raise
+                      retry_after = exc.headers.get("Retry-After")
+                      delay = int(retry_after) if retry_after and retry_after.isdigit() else min(90, 8 * (attempt + 1))
+                      print(f"rate limited ({exc.code}); retrying in {delay}s")
+                      time.sleep(delay)
 
-          existing = {}
+          existing_by_id = {}
           page = 1
           while True:
               items = request("GET", f"{api}/issues?state=all&per_page=100&page={page}")
@@ -78,30 +95,61 @@ jobs:
                       continue
                   m = re.match(r"^\[(P\d+-\d+)\]\s+", item.get("title", ""))
                   if m:
-                      existing[m.group(1)] = item
+                      existing_by_id.setdefault(m.group(1), []).append(item)
               if len(items) < 100:
                   break
               page += 1
 
+          # If previous importer runs raced, retain the oldest issue for each
+          # planning ID and close the extras as duplicates.
+          duplicates_closed = 0
+          canonical = {}
+          for issue_id, items in existing_by_id.items():
+              items.sort(key=lambda x: x["number"])
+              canonical[issue_id] = items[0]
+              for duplicate in items[1:]:
+                  if duplicate.get("state") != "closed":
+                      request(
+                          "PATCH",
+                          f"{api}/issues/{duplicate['number']}",
+                          {"state": "closed", "state_reason": "duplicate"},
+                      )
+                      duplicates_closed += 1
+                      print(f"closed duplicate #{duplicate['number']} for {issue_id}")
+
           created = 0
           updated = 0
+          reopened = 0
           unchanged = 0
 
           for issue_id, title, body in planned:
-              current = existing.get(issue_id)
+              current = canonical.get(issue_id)
               if current is None:
-                  request("POST", f"{api}/issues", {"title": title, "body": body})
+                  current = request("POST", f"{api}/issues", {"title": title, "body": body})
+                  canonical[issue_id] = current
                   created += 1
-                  print(f"created {issue_id}")
+                  print(f"created {issue_id} as #{current['number']}")
                   continue
 
-              current_body = (current.get("body") or "").strip()
-              if current.get("title") != title or current_body != body:
-                  request("PATCH", f"{api}/issues/{current['number']}", {"title": title, "body": body})
+              patch = {}
+              if current.get("title") != title:
+                  patch["title"] = title
+              if (current.get("body") or "").strip() != body:
+                  patch["body"] = body
+              if current.get("state") != "open":
+                  patch["state"] = "open"
+                  patch["state_reason"] = "reopened"
+                  reopened += 1
+
+              if patch:
+                  request("PATCH", f"{api}/issues/{current['number']}", patch)
                   updated += 1
-                  print(f"updated {issue_id}")
+                  print(f"synchronized {issue_id} on #{current['number']}")
               else:
                   unchanged += 1
 
-          print(f"planned={len(planned)} created={created} updated={updated} unchanged={unchanged}")
+          print(
+              f"planned={len(planned)} created={created} updated={updated} "
+              f"reopened={reopened} unchanged={unchanged} duplicates_closed={duplicates_closed}"
+          )
           PY
