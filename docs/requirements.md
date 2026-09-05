@@ -313,3 +313,49 @@ Users without one of these paid entitlements shall not be able to create new use
 The application shall validate the user's entitlement before enabling the lesson-creation workflow.
 
 The policy governing continued access to previously created lessons after a subscription expires is intentionally left unspecified and shall be defined separately as part of the product and billing policy.
+
+## 19. Desktop Mode and Phonetic Guidance
+
+Parrot shall provide a visual **Desktop Mode** intended for focused study when the user can look at and interact with the screen.
+
+Desktop Mode is particularly important for target languages whose normal writing system is unfamiliar to the learner, including languages using non-Latin scripts such as Chinese, Japanese, Korean, Russian, Arabic, and others.
+
+For the current sentence, Desktop Mode shall display at least:
+
+- the sentence in the user's native language;
+- the sentence in the target language in its normal writing system;
+- simple learner-oriented phonetic guidance for the target sentence;
+- the current lesson and sentence position;
+- a minimal set of large navigation controls.
+
+The phonetic guidance should, where practical, explain unfamiliar target-language sounds by referring to words or sound fragments familiar from the user's native language. The objective is to provide an immediately understandable pronunciation bridge rather than require the learner to understand formal phonetic notation.
+
+Native-language sound comparisons are approximations and shall not be presented as exact equivalents when the target-language sound differs materially. Where useful, standard romanization or transliteration systems may supplement the simple guidance, for example Pinyin for Mandarin, Hepburn romanization for Japanese, Revised Romanization for Korean, or an appropriate transliteration for Cyrillic-script languages.
+
+For each sentence, Desktop Mode shall allow the user to play the native-language sentence followed by the target-language sentence so that the written text, phonetic guidance, and reference pronunciation can be studied together.
+
+The initial Desktop Mode navigation controls should remain deliberately simple and include at least:
+
+- previous sentence;
+- replay/play sentence pair;
+- repeat target-language sentence;
+- next sentence;
+- return to the normal hands-free lesson mode.
+
+### Voice mode commands
+
+The voice command:
+
+- `Display`
+
+shall switch the application from the normal hands-free lesson experience into Desktop Mode while preserving the current lesson and sentence.
+
+The voice command:
+
+- `Resume`
+
+shall leave Desktop Mode and return to the normal hands-free lesson mode at the same lesson and sentence.
+
+As with all Parrot voice commands, `Display` and `Resume` shall be interpreted as commands only when the complete recognized utterance matches the command grammar, rather than when those words merely occur inside a sentence being practiced.
+
+Desktop Mode shall not replace the normal hands-free learning workflow. It is a complementary study mode for cases where visual text, script recognition, and pronunciation assistance are useful.
