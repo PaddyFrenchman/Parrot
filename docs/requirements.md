@@ -279,3 +279,37 @@ The defining principle of Parrot is:
 > A user should be able to complete a language lesson without needing to touch or look at the phone.
 
 The touchscreen interface is important, but voice interaction is the primary operational model during active learning.
+
+## 18. User-Created Lessons (Premium Feature)
+
+Parrot shall allow entitled users to create their own language lessons from sentences that they speak in their native language.
+
+For each sentence in a user-created lesson, the application shall support the following workflow:
+
+1. The user records or dictates a sentence in the configured native language.
+2. The application recognizes the spoken sentence and produces its native-language text representation.
+3. The user shall be able to review and correct the recognized native-language text before continuing.
+4. The application generates a translation of that sentence in the configured target language.
+5. The user shall be able to review and, where appropriate, edit the generated target-language translation before saving it.
+6. The native-language sentence and the target-language translation are stored as one sentence pair in the user-created lesson.
+
+User-created lessons shall follow the same general lesson structure as built-in lessons and shall contain exactly 10 sentence pairs.
+
+Once created, a user-created lesson shall participate in the normal Parrot learning flow, including speech playback, spoken-response scoring, sentence navigation, the `Repeat` command, the `Translation` command, progress tracking, and Night Mode once the lesson has been completed.
+
+Lesson data should identify whether a lesson is built into the application or was created by the user.
+
+### Premium entitlement
+
+The ability to create user-defined lessons shall be a paid feature.
+
+It shall be available only to users who have either:
+
+- purchased the application through a supported one-time purchase model; or
+- have an active Parrot subscription.
+
+Users without one of these paid entitlements shall not be able to create new user-defined lessons.
+
+The application shall validate the user's entitlement before enabling the lesson-creation workflow.
+
+The policy governing continued access to previously created lessons after a subscription expires is intentionally left unspecified and shall be defined separately as part of the product and billing policy.
