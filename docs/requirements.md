@@ -352,10 +352,10 @@ shall switch the application from the normal hands-free lesson experience into D
 
 The voice command:
 
-- `Resume`
+- `Hands-free`
 
 shall leave Desktop Mode and return to the normal hands-free lesson mode at the same lesson and sentence.
 
-As with all Parrot voice commands, `Display` and `Resume` shall be interpreted as commands only when the complete recognized utterance matches the command grammar, rather than when those words merely occur inside a sentence being practiced.
+As with all Parrot voice commands, `Display` and `Hands-free` shall be interpreted as commands only when the complete recognized utterance matches the command grammar, rather than when those words merely occur inside a sentence being practiced.
 
 Desktop Mode shall not replace the normal hands-free learning workflow. It is a complementary study mode for cases where visual text, script recognition, and pronunciation assistance are useful.
