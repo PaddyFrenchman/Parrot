@@ -64,6 +64,7 @@ The following voice commands shall be supported:
 - `Next`
 - `Previous`
 - `Repeat`
+- `Translation`
 - `Again`
 
 Command semantics:
@@ -71,6 +72,7 @@ Command semantics:
 - `Next`: move to the next sentence.
 - `Previous`: move to the previous sentence.
 - `Repeat`: replay the current sentence in the learning language.
+- `Translation`: replay only the current sentence in the user's native language. It shall not replay the target-language sentence or the full native/target sentence pair.
 - `Again`: allow the user to attempt the current sentence again.
 
 ## 7. Lesson Navigation
