@@ -359,3 +359,15 @@ shall leave Desktop Mode and return to the normal hands-free lesson mode at the 
 As with all Parrot voice commands, `Display` and `Hands-free` shall be interpreted as commands only when the complete recognized utterance matches the command grammar, rather than when those words merely occur inside a sentence being practiced.
 
 Desktop Mode shall not replace the normal hands-free learning workflow. It is a complementary study mode for cases where visual text, script recognition, and pronunciation assistance are useful.
+
+## 20. Night Mode Voice Command
+
+The voice command:
+
+- `Night mode`
+
+shall switch the application into Night Mode.
+
+If a valid Night Mode configuration already exists, including the selected completed lessons and playback duration, the application shall use that configuration. If required Night Mode settings have not yet been configured, the application shall request or present the necessary configuration before playback begins.
+
+As with all Parrot voice commands, `Night mode` shall be interpreted as a command only when the complete recognized utterance matches the command grammar, rather than when those words merely occur inside a sentence being practiced.
