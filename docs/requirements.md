@@ -138,7 +138,8 @@ At minimum it shall show:
 - previous-sentence control;
 - repeat/replay control;
 - next-sentence control;
-- lesson-selection/navigation control.
+- lesson-selection/navigation control;
+- Night Mode control and timer configuration.
 
 Touch targets should be large and suitable for mobile use.
 
@@ -201,11 +202,56 @@ The application should retain enough local progress information to remember:
 
 - current lesson;
 - current sentence;
-- scores obtained for practiced sentences.
+- scores obtained for practiced sentences;
+- which lessons have been completed.
 
 A later version may use these scores to automatically generate revision lessons containing sentences on which the user performs poorly.
 
-## 15. MVP Scope
+## 15. Night Mode
+
+The application shall provide a Night Mode for passive listening and reinforcement, for example while the user is going to sleep.
+
+Night Mode shall operate without requiring the user to answer, repeat a sentence, or receive a score.
+
+The user shall be able to select one or more previously completed lessons for Night Mode playback. The application may also provide an option to use all completed lessons.
+
+For each sentence in Night Mode, the application shall:
+
+1. Speak the sentence in the user's native language.
+2. Speak the corresponding sentence in the language being learned.
+3. Advance automatically to the next sentence.
+
+When the last sentence of a selected lesson is reached, playback shall continue with the next selected lesson. When the last selected lesson is completed, Night Mode shall cycle back to the first selected lesson and continue playback.
+
+Night Mode shall include a configurable playback timer. The user shall be able to select a duration, for example two hours. Playback shall continue cyclically for the selected duration and shall stop automatically when the timer expires.
+
+Night Mode should require no user interaction once playback has started. The screen may be dimmed or turned off while audio playback continues, subject to Android platform restrictions.
+
+The Night Mode playback sequence is therefore conceptually:
+
+```text
+SELECT COMPLETED LESSONS
+      ↓
+START TIMER
+      ↓
+SPEAK NATIVE
+      ↓
+SPEAK TARGET
+      ↓
+NEXT SENTENCE
+      ↓
+NEXT LESSON
+      ↓
+END OF SELECTION?
+      ↓
+CYCLE TO FIRST LESSON
+      ↓
+CONTINUE UNTIL TIMER EXPIRES
+      ↓
+STOP
+```
+
+## 16. MVP Scope
 
 The first usable version should include:
 
@@ -221,11 +267,12 @@ The first usable version should include:
 - all defined voice commands;
 - audible score feedback;
 - local lesson content;
-- local progress storage.
+- local progress storage;
+- Night Mode with completed-lesson selection, cyclic passive playback, and configurable timer.
 
 The MVP should prioritize reliability of the spoken interaction loop over visual complexity.
 
-## 16. Design Principle
+## 17. Design Principle
 
 The defining principle of Parrot is:
 
