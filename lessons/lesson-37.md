@@ -1,53 +1,75 @@
 # Lesson 37 — Talking about hobbies
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Mi piace leggere.
-- **Français:** J'aime lire.
+[IT] Mi piace leggere.
+[FR] J'aime lire.
+[SP] Me gusta leer.
+[ENG] I like reading.
 
 ## 02
 
-- **Italiano:** Mi piace camminare.
-- **Français:** J'aime marcher.
+[IT] Mi piace camminare.
+[FR] J'aime marcher.
+[SP] Me gusta caminar.
+[ENG] I like walking.
 
 ## 03
 
-- **Italiano:** Vado spesso in bicicletta.
-- **Français:** Je fais souvent du vélo.
+[IT] Vado spesso in bicicletta.
+[FR] Je fais souvent du vélo.
+[SP] Voy a menudo en bicicleta.
+[ENG] I often go cycling.
 
 ## 04
 
-- **Italiano:** Ascolto musica ogni giorno.
-- **Français:** J'écoute de la musique chaque jour.
+[IT] Ascolto musica ogni giorno.
+[FR] J'écoute de la musique chaque jour.
+[SP] Escucho música todos los días.
+[ENG] I listen to music every day.
 
 ## 05
 
-- **Italiano:** Mi piace cucinare.
-- **Français:** J'aime cuisiner.
+[IT] Mi piace cucinare.
+[FR] J'aime cuisiner.
+[SP] Me gusta cocinar.
+[ENG] I like cooking.
 
 ## 06
 
-- **Italiano:** Sto imparando una nuova lingua.
-- **Français:** J'apprends une nouvelle langue.
+[IT] Sto imparando una nuova lingua.
+[FR] J'apprends une nouvelle langue.
+[SP] Estoy aprendiendo un idioma nuevo.
+[ENG] I am learning a new language.
 
 ## 07
 
-- **Italiano:** Nel fine settimana faccio fotografie.
-- **Français:** Le week-end, je prends des photos.
+[IT] Nel fine settimana faccio fotografie.
+[FR] Le week-end, je prends des photos.
+[SP] Los fines de semana hago fotografías.
+[ENG] I take photographs at weekends.
 
 ## 08
 
-- **Italiano:** Quali sono i suoi hobby?
-- **Français:** Quels sont vos loisirs ?
+[IT] Quali sono i suoi hobby?
+[FR] Quels sont vos loisirs ?
+[SP] ¿Cuáles son sus aficiones?
+[ENG] What are your hobbies?
 
 ## 09
 
-- **Italiano:** Mi consigli un libro, per favore.
-- **Français:** Conseillez-moi un livre, s'il vous plaît.
+[IT] Mi consigli un libro, per favore.
+[FR] Conseillez-moi un livre, s'il vous plaît.
+[SP] Recomiéndeme un libro, por favor.
+[ENG] Please recommend a book to me.
 
 ## 10
 
-- **Italiano:** Grazie per il consiglio.
-- **Français:** Merci pour le conseil.
+[IT] Grazie per il consiglio.
+[FR] Merci pour le conseil.
+[SP] Gracias por el consejo.
+[ENG] Thank you for the advice.
+

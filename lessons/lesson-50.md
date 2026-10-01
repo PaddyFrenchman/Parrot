@@ -1,53 +1,75 @@
 # Lesson 50 — Saying goodbye and keeping in touch
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Arrivederci, è stato un piacere.
-- **Français:** Au revoir, cela a été un plaisir.
+[IT] Arrivederci, è stato un piacere.
+[FR] Au revoir, cela a été un plaisir.
+[SP] Adiós, ha sido un placer.
+[ENG] Goodbye, it has been a pleasure.
 
 ## 02
 
-- **Italiano:** Grazie per la sua gentilezza.
-- **Français:** Merci pour votre gentillesse.
+[IT] Grazie per la sua gentilezza.
+[FR] Merci pour votre gentillesse.
+[SP] Gracias por su amabilidad.
+[ENG] Thank you for your kindness.
 
 ## 03
 
-- **Italiano:** Spero di rivederla presto.
-- **Français:** J'espère vous revoir bientôt.
+[IT] Spero di rivederla presto.
+[FR] J'espère vous revoir bientôt.
+[SP] Espero volver a verle pronto.
+[ENG] I hope to see you again soon.
 
 ## 04
 
-- **Italiano:** Le auguro un buon viaggio.
-- **Français:** Je vous souhaite un bon voyage.
+[IT] Le auguro un buon viaggio.
+[FR] Je vous souhaite un bon voyage.
+[SP] Le deseo un buen viaje.
+[ENG] I wish you a pleasant journey.
 
 ## 05
 
-- **Italiano:** Mi scriva quando arriva, per favore.
-- **Français:** Écrivez-moi à votre arrivée, s'il vous plaît.
+[IT] Mi scriva quando arriva, per favore.
+[FR] Écrivez-moi à votre arrivée, s'il vous plaît.
+[SP] Escríbame cuando llegue, por favor.
+[ENG] Please write to me when you arrive.
 
 ## 06
 
-- **Italiano:** Possiamo restare in contatto?
-- **Français:** Pouvons-nous rester en contact ?
+[IT] Possiamo restare in contatto?
+[FR] Pouvons-nous rester en contact ?
+[SP] ¿Podemos seguir en contacto?
+[ENG] Can we keep in touch?
 
 ## 07
 
-- **Italiano:** Mi lasci il suo indirizzo email, per favore.
-- **Français:** Laissez-moi votre adresse e-mail, s'il vous plaît.
+[IT] Mi lasci il suo indirizzo email, per favore.
+[FR] Laissez-moi votre adresse e-mail, s'il vous plaît.
+[SP] Déjeme su dirección de correo electrónico, por favor.
+[ENG] Please leave me your email address.
 
 ## 08
 
-- **Italiano:** Le mando il mio numero.
-- **Français:** Je vous envoie mon numéro.
+[IT] Le mando il mio numero.
+[FR] Je vous envoie mon numéro.
+[SP] Le enviaré mi número.
+[ENG] I will send you my number.
 
 ## 09
 
-- **Italiano:** A presto e grazie ancora.
-- **Français:** À bientôt et merci encore.
+[IT] A presto e grazie ancora.
+[FR] À bientôt et merci encore.
+[SP] Hasta pronto y gracias.
+[ENG] See you soon, and thank you.
 
 ## 10
 
-- **Italiano:** Si prenda cura di sé.
-- **Français:** Prenez soin de vous.
+[IT] Si prenda cura di sé.
+[FR] Prenez soin de vous.
+[SP] Cuídese.
+[ENG] Take care.
+

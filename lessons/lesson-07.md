@@ -1,53 +1,75 @@
 # Lesson 07 — Days, dates, and time
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Che giorno è oggi, per favore?
-- **Français:** Quel jour sommes-nous aujourd'hui, s'il vous plaît ?
+[IT] Che giorno è oggi, per favore?
+[FR] Quel jour sommes-nous aujourd'hui, s'il vous plaît ?
+[SP] ¿Qué día es hoy, por favor?
+[ENG] What day is it today, please?
 
 ## 02
 
-- **Italiano:** Oggi è lunedì.
-- **Français:** Aujourd'hui, c'est lundi.
+[IT] Oggi è lunedì.
+[FR] Aujourd'hui, c'est lundi.
+[SP] Hoy es lunes.
+[ENG] Today is Monday.
 
 ## 03
 
-- **Italiano:** Domani è martedì.
-- **Français:** Demain, c'est mardi.
+[IT] Domani è martedì.
+[FR] Demain, c'est mardi.
+[SP] Mañana es martes.
+[ENG] Tomorrow is Tuesday.
 
 ## 04
 
-- **Italiano:** Che ore sono, per favore?
-- **Français:** Quelle heure est-il, s'il vous plaît ?
+[IT] Che ore sono, per favore?
+[FR] Quelle heure est-il, s'il vous plaît ?
+[SP] ¿Qué hora es, por favor?
+[ENG] What time is it, please?
 
 ## 05
 
-- **Italiano:** Sono le tre.
-- **Français:** Il est trois heures.
+[IT] Sono le tre.
+[FR] Il est trois heures.
+[SP] Son las tres.
+[ENG] It is three o'clock.
 
 ## 06
 
-- **Italiano:** L'appuntamento è alle dieci.
-- **Français:** Le rendez-vous est à dix heures.
+[IT] L'appuntamento è alle dieci.
+[FR] Le rendez-vous est à dix heures.
+[SP] La cita es a las diez.
+[ENG] The appointment is at ten o'clock.
 
 ## 07
 
-- **Italiano:** Parto il primo ottobre.
-- **Français:** Je pars le premier octobre.
+[IT] Parto il primo ottobre.
+[FR] Je pars le premier octobre.
+[SP] Me voy el primero de octubre.
+[ENG] I am leaving on the first of October.
 
 ## 08
 
-- **Italiano:** Arrivo domani mattina.
-- **Français:** J'arrive demain matin.
+[IT] Arrivo domani mattina.
+[FR] J'arrive demain matin.
+[SP] Llego mañana por la mañana.
+[ENG] I arrive tomorrow morning.
 
 ## 09
 
-- **Italiano:** Il negozio chiude alle sei.
-- **Français:** Le magasin ferme à six heures.
+[IT] Il negozio chiude alle sei.
+[FR] Le magasin ferme à six heures.
+[SP] La tienda cierra a las seis.
+[ENG] The shop closes at six o'clock.
 
 ## 10
 
-- **Italiano:** Grazie per aver confermato l'orario.
-- **Français:** Merci d'avoir confirmé l'heure.
+[IT] Grazie per aver confermato l'orario.
+[FR] Merci d'avoir confirmé l'heure.
+[SP] Gracias por confirmar la hora.
+[ENG] Thank you for confirming the time.
+

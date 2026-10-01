@@ -1,53 +1,75 @@
 # Lesson 04 — Talking about your family
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Ho due figli.
-- **Français:** J'ai deux enfants.
+[IT] Ho due figli.
+[FR] J'ai deux enfants.
+[SP] Tengo dos hijos.
+[ENG] I have two children.
 
 ## 02
 
-- **Italiano:** I miei figli vivono in Germania.
-- **Français:** Mes enfants vivent en Allemagne.
+[IT] I miei figli vivono in Germania.
+[FR] Mes enfants vivent en Allemagne.
+[SP] Mis hijos viven en Alemania.
+[ENG] My children live in Germany.
 
 ## 03
 
-- **Italiano:** Questa è mia madre.
-- **Français:** Voici ma mère.
+[IT] Questa è mia madre.
+[FR] Voici ma mère.
+[SP] Esta es mi madre.
+[ENG] This is my mother.
 
 ## 04
 
-- **Italiano:** Questo è mio padre.
-- **Français:** Voici mon père.
+[IT] Questo è mio padre.
+[FR] Voici mon père.
+[SP] Este es mi padre.
+[ENG] This is my father.
 
 ## 05
 
-- **Italiano:** Ho una sorella.
-- **Français:** J'ai une sœur.
+[IT] Ho una sorella.
+[FR] J'ai une sœur.
+[SP] Tengo una hermana.
+[ENG] I have a sister.
 
 ## 06
 
-- **Italiano:** Mio fratello vive qui.
-- **Français:** Mon frère habite ici.
+[IT] Mio fratello vive qui.
+[FR] Mon frère habite ici.
+[SP] Mi hermano vive aquí.
+[ENG] My brother lives here.
 
 ## 07
 
-- **Italiano:** La mia famiglia è francese.
-- **Français:** Ma famille est française.
+[IT] La mia famiglia è francese.
+[FR] Ma famille est française.
+[SP] Mi familia es francesa.
+[ENG] My family is French.
 
 ## 08
 
-- **Italiano:** Sono divorziato.
-- **Français:** Je suis divorcé.
+[IT] Sono divorziato.
+[FR] Je suis divorcé.
+[SP] Estoy divorciado.
+[ENG] I am divorced.
 
 ## 09
 
-- **Italiano:** Ha dei figli, per favore?
-- **Français:** Avez-vous des enfants, s'il vous plaît ?
+[IT] Ha dei figli, per favore?
+[FR] Avez-vous des enfants, s'il vous plaît ?
+[SP] ¿Tiene hijos, por favor?
+[ENG] Do you have children, please?
 
 ## 10
 
-- **Italiano:** Grazie per avermi parlato della sua famiglia.
-- **Français:** Merci de m'avoir parlé de votre famille.
+[IT] Grazie per avermi parlato della sua famiglia.
+[FR] Merci de m'avoir parlé de votre famille.
+[SP] Gracias por hablarme de su familia.
+[ENG] Thank you for telling me about your family.
+

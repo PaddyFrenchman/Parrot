@@ -1,53 +1,75 @@
 # Lesson 49 — Talking about work
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Lavoro come ingegnere.
-- **Français:** Je travaille comme ingénieur.
+[IT] Lavoro come ingegnere.
+[FR] Je travaille comme ingénieur.
+[SP] Trabajo como ingeniero.
+[ENG] I work as an engineer.
 
 ## 02
 
-- **Italiano:** Lavoro da casa.
-- **Français:** Je travaille de chez moi.
+[IT] Lavoro da casa.
+[FR] Je travaille de chez moi.
+[SP] Trabajo desde casa.
+[ENG] I work from home.
 
 ## 03
 
-- **Italiano:** Mi occupo di software.
-- **Français:** Je m'occupe de logiciels.
+[IT] Mi occupo di software.
+[FR] Je m'occupe de logiciels.
+[SP] Me dedico al software.
+[ENG] I work with software.
 
 ## 04
 
-- **Italiano:** Oggi ho una riunione.
-- **Français:** Aujourd'hui, j'ai une réunion.
+[IT] Oggi ho una riunione.
+[FR] Aujourd'hui, j'ai une réunion.
+[SP] Hoy tengo una reunión.
+[ENG] I have a meeting today.
 
 ## 05
 
-- **Italiano:** Inizio alle nove.
-- **Français:** Je commence à neuf heures.
+[IT] Inizio alle nove.
+[FR] Je commence à neuf heures.
+[SP] Empiezo a las nueve.
+[ENG] I start at nine.
 
 ## 06
 
-- **Italiano:** Finisco alle cinque.
-- **Français:** Je termine à cinq heures.
+[IT] Finisco alle cinque.
+[FR] Je termine à cinq heures.
+[SP] Termino a las cinco.
+[ENG] I finish at five.
 
 ## 07
 
-- **Italiano:** Sto cercando lavoro.
-- **Français:** Je cherche du travail.
+[IT] Sto cercando lavoro.
+[FR] Je cherche du travail.
+[SP] Estoy buscando trabajo.
+[ENG] I am looking for work.
 
 ## 08
 
-- **Italiano:** Può mandarmi i dettagli, per favore?
-- **Français:** Pouvez-vous m'envoyer les détails, s'il vous plaît ?
+[IT] Può mandarmi i dettagli, per favore?
+[FR] Pouvez-vous m'envoyer les détails, s'il vous plaît ?
+[SP] ¿Puede enviarme los detalles, por favor?
+[ENG] Could you send me the details, please?
 
 ## 09
 
-- **Italiano:** Mi spieghi il progetto, per favore.
-- **Français:** Expliquez-moi le projet, s'il vous plaît.
+[IT] Mi spieghi il progetto, per favore.
+[FR] Expliquez-moi le projet, s'il vous plaît.
+[SP] Explíqueme el proyecto, por favor.
+[ENG] Please explain the project to me.
 
 ## 10
 
-- **Italiano:** Grazie per il suo tempo.
-- **Français:** Merci pour votre temps.
+[IT] Grazie per il suo tempo.
+[FR] Merci pour votre temps.
+[SP] Gracias por su tiempo.
+[ENG] Thank you for your time.
+

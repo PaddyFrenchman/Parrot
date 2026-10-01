@@ -1,53 +1,75 @@
 # Lesson 18 — Asking for help at the hotel
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Mi scusi, la chiave non funziona.
-- **Français:** Excusez-moi, la clé ne fonctionne pas.
+[IT] Mi scusi, la chiave non funziona.
+[FR] Excusez-moi, la clé ne fonctionne pas.
+[SP] Disculpe, la llave no funciona.
+[ENG] Excuse me, the key does not work.
 
 ## 02
 
-- **Italiano:** Può aiutarmi, per favore?
-- **Français:** Pouvez-vous m'aider, s'il vous plaît ?
+[IT] Può aiutarmi, per favore?
+[FR] Pouvez-vous m'aider, s'il vous plaît ?
+[SP] ¿Puede ayudarme, por favor?
+[ENG] Could you help me, please?
 
 ## 03
 
-- **Italiano:** Vorrei un altro asciugamano, per favore.
-- **Français:** Je voudrais une autre serviette, s'il vous plaît.
+[IT] Vorrei un altro asciugamano, per favore.
+[FR] Je voudrais une autre serviette, s'il vous plaît.
+[SP] Quisiera otra toalla, por favor.
+[ENG] I would like another towel, please.
 
 ## 04
 
-- **Italiano:** Può portarmi una coperta, per favore?
-- **Français:** Pouvez-vous m'apporter une couverture, s'il vous plaît ?
+[IT] Può portarmi una coperta, per favore?
+[FR] Pouvez-vous m'apporter une couverture, s'il vous plaît ?
+[SP] ¿Puede traerme una manta, por favor?
+[ENG] Could you bring me a blanket, please?
 
 ## 05
 
-- **Italiano:** L'acqua calda non funziona.
-- **Français:** L'eau chaude ne fonctionne pas.
+[IT] L'acqua calda non funziona.
+[FR] L'eau chaude ne fonctionne pas.
+[SP] El agua caliente no funciona.
+[ENG] The hot water is not working.
 
 ## 06
 
-- **Italiano:** Può controllare il riscaldamento, per favore?
-- **Français:** Pouvez-vous vérifier le chauffage, s'il vous plaît ?
+[IT] Può controllare il riscaldamento, per favore?
+[FR] Pouvez-vous vérifier le chauffage, s'il vous plaît ?
+[SP] ¿Puede revisar la calefacción, por favor?
+[ENG] Could you check the heating, please?
 
 ## 07
 
-- **Italiano:** Vorrei cambiare camera, per favore.
-- **Français:** Je voudrais changer de chambre, s'il vous plaît.
+[IT] Vorrei cambiare camera, per favore.
+[FR] Je voudrais changer de chambre, s'il vous plaît.
+[SP] Quisiera cambiar de habitación, por favor.
+[ENG] I would like to change rooms, please.
 
 ## 08
 
-- **Italiano:** Può chiamare un taxi, per favore?
-- **Français:** Pouvez-vous appeler un taxi, s'il vous plaît ?
+[IT] Può chiamare un taxi, per favore?
+[FR] Pouvez-vous appeler un taxi, s'il vous plaît ?
+[SP] ¿Puede llamar a un taxi, por favor?
+[ENG] Could you call a taxi, please?
 
 ## 09
 
-- **Italiano:** Può svegliarmi alle sette, per favore?
-- **Français:** Pouvez-vous me réveiller à sept heures, s'il vous plaît ?
+[IT] Può svegliarmi alle sette, per favore?
+[FR] Pouvez-vous me réveiller à sept heures, s'il vous plaît ?
+[SP] ¿Puede despertarme a las siete, por favor?
+[ENG] Could you wake me at seven, please?
 
 ## 10
 
-- **Italiano:** Grazie per il suo aiuto.
-- **Français:** Merci pour votre aide.
+[IT] Grazie per il suo aiuto.
+[FR] Merci pour votre aide.
+[SP] Gracias por su ayuda.
+[ENG] Thank you for your help.
+

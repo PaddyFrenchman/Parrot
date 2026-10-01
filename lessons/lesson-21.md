@@ -1,53 +1,75 @@
 # Lesson 21 — Ordering food at a restaurant
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Il menù, per favore.
-- **Français:** La carte, s'il vous plaît.
+[IT] Il menù, per favore.
+[FR] La carte, s'il vous plaît.
+[SP] La carta, por favor.
+[ENG] The menu, please.
 
 ## 02
 
-- **Italiano:** Che cosa mi consiglia, per favore?
-- **Français:** Que me conseillez-vous, s'il vous plaît ?
+[IT] Che cosa mi consiglia, per favore?
+[FR] Que me conseillez-vous, s'il vous plaît ?
+[SP] ¿Qué me recomienda, por favor?
+[ENG] What would you recommend, please?
 
 ## 03
 
-- **Italiano:** Vorrei una pizza, per favore.
-- **Français:** Je voudrais une pizza, s'il vous plaît.
+[IT] Vorrei una pizza, per favore.
+[FR] Je voudrais une pizza, s'il vous plaît.
+[SP] Quisiera una pizza, por favor.
+[ENG] I would like a pizza, please.
 
 ## 04
 
-- **Italiano:** Vorrei la pasta al pomodoro, per favore.
-- **Français:** Je voudrais les pâtes à la tomate, s'il vous plaît.
+[IT] Vorrei la pasta al pomodoro, per favore.
+[FR] Je voudrais les pâtes à la tomate, s'il vous plaît.
+[SP] Quisiera pasta con tomate, por favor.
+[ENG] I would like pasta with tomato sauce, please.
 
 ## 05
 
-- **Italiano:** Come contorno, vorrei un'insalata, per favore.
-- **Français:** Comme accompagnement, je voudrais une salade, s'il vous plaît.
+[IT] Come contorno, vorrei un'insalata, per favore.
+[FR] Comme accompagnement, je voudrais une salade, s'il vous plaît.
+[SP] De acompañamiento, quisiera una ensalada, por favor.
+[ENG] As a side dish, I would like a salad, please.
 
 ## 06
 
-- **Italiano:** Vorrei la carne ben cotta, per favore.
-- **Français:** Je voudrais la viande bien cuite, s'il vous plaît.
+[IT] Vorrei la carne ben cotta, per favore.
+[FR] Je voudrais la viande bien cuite, s'il vous plaît.
+[SP] Quisiera la carne bien hecha, por favor.
+[ENG] I would like the meat well done, please.
 
 ## 07
 
-- **Italiano:** Può portarmi del pane, per favore?
-- **Français:** Pouvez-vous m'apporter du pain, s'il vous plaît ?
+[IT] Può portarmi del pane, per favore?
+[FR] Pouvez-vous m'apporter du pain, s'il vous plaît ?
+[SP] ¿Puede traerme pan, por favor?
+[ENG] Could you bring me some bread, please?
 
 ## 08
 
-- **Italiano:** Vorrei ordinare un dolce, per favore.
-- **Français:** Je voudrais commander un dessert, s'il vous plaît.
+[IT] Vorrei ordinare un dolce, per favore.
+[FR] Je voudrais commander un dessert, s'il vous plaît.
+[SP] Quisiera pedir un postre, por favor.
+[ENG] I would like to order a dessert, please.
 
 ## 09
 
-- **Italiano:** Era tutto molto buono.
-- **Français:** Tout était très bon.
+[IT] Era tutto molto buono.
+[FR] Tout était très bon.
+[SP] Todo estaba muy rico.
+[ENG] Everything was very good.
 
 ## 10
 
-- **Italiano:** Grazie per il servizio.
-- **Français:** Merci pour le service.
+[IT] Grazie per il servizio.
+[FR] Merci pour le service.
+[SP] Gracias por el servicio.
+[ENG] Thank you for the service.
+

@@ -1,53 +1,75 @@
 # Lesson 14 — At the airport
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Dov'è il banco del check-in, per favore?
-- **Français:** Où est le comptoir d'enregistrement, s'il vous plaît ?
+[IT] Dov'è il banco del check-in, per favore?
+[FR] Où est le comptoir d'enregistrement, s'il vous plaît ?
+[SP] ¿Dónde está el mostrador de facturación, por favor?
+[ENG] Where is the check-in desk, please?
 
 ## 02
 
-- **Italiano:** Ecco il mio passaporto.
-- **Français:** Voici mon passeport.
+[IT] Ecco il mio passaporto.
+[FR] Voici mon passeport.
+[SP] Aquí tiene mi pasaporte.
+[ENG] Here is my passport.
 
 ## 03
 
-- **Italiano:** Ho una valigia da imbarcare.
-- **Français:** J'ai une valise à enregistrer.
+[IT] Ho una valigia da imbarcare.
+[FR] J'ai une valise à enregistrer.
+[SP] Tengo una maleta para facturar.
+[ENG] I have one suitcase to check in.
 
 ## 04
 
-- **Italiano:** Vorrei un posto vicino al corridoio, per favore.
-- **Français:** Je voudrais une place près du couloir, s'il vous plaît.
+[IT] Vorrei un posto vicino al corridoio, per favore.
+[FR] Je voudrais une place près du couloir, s'il vous plaît.
+[SP] Quisiera un asiento de pasillo, por favor.
+[ENG] I would like an aisle seat, please.
 
 ## 05
 
-- **Italiano:** Dov'è il controllo di sicurezza, per favore?
-- **Français:** Où est le contrôle de sécurité, s'il vous plaît ?
+[IT] Dov'è il controllo di sicurezza, per favore?
+[FR] Où est le contrôle de sécurité, s'il vous plaît ?
+[SP] ¿Dónde está el control de seguridad, por favor?
+[ENG] Where is security, please?
 
 ## 06
 
-- **Italiano:** Qual è il mio gate, per favore?
-- **Français:** Quelle est ma porte d'embarquement, s'il vous plaît ?
+[IT] Qual è il mio gate, per favore?
+[FR] Quelle est ma porte d'embarquement, s'il vous plaît ?
+[SP] ¿Cuál es mi puerta de embarque, por favor?
+[ENG] Which is my boarding gate, please?
 
 ## 07
 
-- **Italiano:** A che ora inizia l'imbarco, per favore?
-- **Français:** À quelle heure commence l'embarquement, s'il vous plaît ?
+[IT] A che ora inizia l'imbarco, per favore?
+[FR] À quelle heure commence l'embarquement, s'il vous plaît ?
+[SP] ¿A qué hora empieza el embarque, por favor?
+[ENG] What time does boarding start, please?
 
 ## 08
 
-- **Italiano:** Il mio volo è in ritardo.
-- **Français:** Mon vol est en retard.
+[IT] Il mio volo è in ritardo.
+[FR] Mon vol est en retard.
+[SP] Mi vuelo va con retraso.
+[ENG] My flight is delayed.
 
 ## 09
 
-- **Italiano:** Dove posso ritirare il bagaglio, per favore?
-- **Français:** Où puis-je récupérer mon bagage, s'il vous plaît ?
+[IT] Dove posso ritirare il bagaglio, per favore?
+[FR] Où puis-je récupérer mon bagage, s'il vous plaît ?
+[SP] ¿Dónde puedo recoger mi equipaje, por favor?
+[ENG] Where can I collect my luggage, please?
 
 ## 10
 
-- **Italiano:** Grazie per le indicazioni.
-- **Français:** Merci pour les indications.
+[IT] Grazie per le indicazioni.
+[FR] Merci pour les indications.
+[SP] Gracias por las indicaciones.
+[ENG] Thank you for the directions.
+

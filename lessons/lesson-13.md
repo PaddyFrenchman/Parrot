@@ -1,53 +1,75 @@
 # Lesson 13 — Travelling by train
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Un biglietto per Roma, per favore.
-- **Français:** Un billet pour Rome, s'il vous plaît.
+[IT] Un biglietto per Roma, per favore.
+[FR] Un billet pour Rome, s'il vous plaît.
+[SP] Un billete para Roma, por favor.
+[ENG] One ticket to Rome, please.
 
 ## 02
 
-- **Italiano:** Vorrei un biglietto di andata e ritorno, per favore.
-- **Français:** Je voudrais un billet aller-retour, s'il vous plaît.
+[IT] Vorrei un biglietto di andata e ritorno, per favore.
+[FR] Je voudrais un billet aller-retour, s'il vous plaît.
+[SP] Quisiera un billete de ida y vuelta, por favor.
+[ENG] I would like a return ticket, please.
 
 ## 03
 
-- **Italiano:** A che ora parte il treno, per favore?
-- **Français:** À quelle heure part le train, s'il vous plaît ?
+[IT] A che ora parte il treno, per favore?
+[FR] À quelle heure part le train, s'il vous plaît ?
+[SP] ¿A qué hora sale el tren, por favor?
+[ENG] What time does the train leave, please?
 
 ## 04
 
-- **Italiano:** Da quale binario parte, per favore?
-- **Français:** De quelle voie part-il, s'il vous plaît ?
+[IT] Da quale binario parte, per favore?
+[FR] De quelle voie part-il, s'il vous plaît ?
+[SP] ¿De qué vía sale, por favor?
+[ENG] Which platform does it leave from, please?
 
 ## 05
 
-- **Italiano:** Devo prenotare un posto?
-- **Français:** Dois-je réserver une place ?
+[IT] Devo prenotare un posto?
+[FR] Dois-je réserver une place ?
+[SP] ¿Tengo que reservar un asiento?
+[ENG] Do I need to reserve a seat?
 
 ## 06
 
-- **Italiano:** Vorrei un posto vicino al finestrino, per favore.
-- **Français:** Je voudrais une place près de la fenêtre, s'il vous plaît.
+[IT] Vorrei un posto vicino al finestrino, per favore.
+[FR] Je voudrais une place près de la fenêtre, s'il vous plaît.
+[SP] Quisiera un asiento junto a la ventana, por favor.
+[ENG] I would like a window seat, please.
 
 ## 07
 
-- **Italiano:** Questo treno ferma a Firenze?
-- **Français:** Ce train s'arrête-t-il à Florence ?
+[IT] Questo treno ferma a Firenze?
+[FR] Ce train s'arrête-t-il à Florence ?
+[SP] ¿Este tren para en Florencia?
+[ENG] Does this train stop in Florence?
 
 ## 08
 
-- **Italiano:** Il treno è in ritardo.
-- **Français:** Le train est en retard.
+[IT] Il treno è in ritardo.
+[FR] Le train est en retard.
+[SP] El tren va con retraso.
+[ENG] The train is delayed.
 
 ## 09
 
-- **Italiano:** Può aiutarmi a trovare il mio posto, per favore?
-- **Français:** Pouvez-vous m'aider à trouver ma place, s'il vous plaît ?
+[IT] Può aiutarmi a trovare il mio posto, per favore?
+[FR] Pouvez-vous m'aider à trouver ma place, s'il vous plaît ?
+[SP] ¿Puede ayudarme a encontrar mi asiento, por favor?
+[ENG] Could you help me find my seat, please?
 
 ## 10
 
-- **Italiano:** Grazie per il suo aiuto.
-- **Français:** Merci pour votre aide.
+[IT] Grazie per il suo aiuto.
+[FR] Merci pour votre aide.
+[SP] Gracias por su ayuda.
+[ENG] Thank you for your help.
+

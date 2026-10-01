@@ -1,53 +1,75 @@
 # Lesson 34 — Asking for Wi-Fi access
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** C'è il Wi-Fi qui, per favore?
-- **Français:** Y a-t-il du Wi-Fi ici, s'il vous plaît ?
+[IT] C'è il Wi-Fi qui, per favore?
+[FR] Y a-t-il du Wi-Fi ici, s'il vous plaît ?
+[SP] ¿Hay wifi aquí, por favor?
+[ENG] Is there Wi-Fi here, please?
 
 ## 02
 
-- **Italiano:** Posso usare il Wi-Fi, per favore?
-- **Français:** Puis-je utiliser le Wi-Fi, s'il vous plaît ?
+[IT] Posso usare il Wi-Fi, per favore?
+[FR] Puis-je utiliser le Wi-Fi, s'il vous plaît ?
+[SP] ¿Puedo usar el wifi, por favor?
+[ENG] May I use the Wi-Fi, please?
 
 ## 03
 
-- **Italiano:** Qual è il nome della rete, per favore?
-- **Français:** Quel est le nom du réseau, s'il vous plaît ?
+[IT] Qual è il nome della rete, per favore?
+[FR] Quel est le nom du réseau, s'il vous plaît ?
+[SP] ¿Cuál es el nombre de la red, por favor?
+[ENG] What is the network name, please?
 
 ## 04
 
-- **Italiano:** Qual è la password, per favore?
-- **Français:** Quel est le mot de passe, s'il vous plaît ?
+[IT] Qual è la password, per favore?
+[FR] Quel est le mot de passe, s'il vous plaît ?
+[SP] ¿Cuál es la contraseña, por favor?
+[ENG] What is the password, please?
 
 ## 05
 
-- **Italiano:** Può scrivere la password, per favore?
-- **Français:** Pouvez-vous écrire le mot de passe, s'il vous plaît ?
+[IT] Può scrivere la password, per favore?
+[FR] Pouvez-vous écrire le mot de passe, s'il vous plaît ?
+[SP] ¿Puede escribir la contraseña, por favor?
+[ENG] Could you write down the password, please?
 
 ## 06
 
-- **Italiano:** La connessione è gratuita?
-- **Français:** La connexion est-elle gratuite ?
+[IT] La connessione è gratuita?
+[FR] La connexion est-elle gratuite ?
+[SP] ¿La conexión es gratuita?
+[ENG] Is the connection free?
 
 ## 07
 
-- **Italiano:** Non riesco a connettermi.
-- **Français:** Je n'arrive pas à me connecter.
+[IT] Non riesco a connettermi.
+[FR] Je n'arrive pas à me connecter.
+[SP] No consigo conectarme.
+[ENG] I cannot connect.
 
 ## 08
 
-- **Italiano:** La connessione è molto lenta.
-- **Français:** La connexion est très lente.
+[IT] La connessione è molto lenta.
+[FR] La connexion est très lente.
+[SP] La conexión es muy lenta.
+[ENG] The connection is very slow.
 
 ## 09
 
-- **Italiano:** Può aiutarmi a connettermi, per favore?
-- **Français:** Pouvez-vous m'aider à me connecter, s'il vous plaît ?
+[IT] Può aiutarmi a connettermi, per favore?
+[FR] Pouvez-vous m'aider à me connecter, s'il vous plaît ?
+[SP] ¿Puede ayudarme a conectarme, por favor?
+[ENG] Could you help me connect, please?
 
 ## 10
 
-- **Italiano:** Grazie, adesso funziona.
-- **Français:** Merci, cela fonctionne maintenant.
+[IT] Grazie, adesso funziona.
+[FR] Merci, cela fonctionne maintenant.
+[SP] Gracias, ahora funciona.
+[ENG] Thank you, it works now.
+

@@ -1,53 +1,75 @@
 # Lesson 44 — At the beach
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Dov'è la spiaggia, per favore?
-- **Français:** Où est la plage, s'il vous plaît ?
+[IT] Dov'è la spiaggia, per favore?
+[FR] Où est la plage, s'il vous plaît ?
+[SP] ¿Dónde está la playa, por favor?
+[ENG] Where is the beach, please?
 
 ## 02
 
-- **Italiano:** Vorrei noleggiare un ombrellone, per favore.
-- **Français:** Je voudrais louer un parasol, s'il vous plaît.
+[IT] Vorrei noleggiare un ombrellone, per favore.
+[FR] Je voudrais louer un parasol, s'il vous plaît.
+[SP] Quisiera alquilar una sombrilla, por favor.
+[ENG] I would like to hire a parasol, please.
 
 ## 03
 
-- **Italiano:** Due lettini, per favore.
-- **Français:** Deux transats, s'il vous plaît.
+[IT] Due lettini, per favore.
+[FR] Deux transats, s'il vous plaît.
+[SP] Dos tumbonas, por favor.
+[ENG] Two sun loungers, please.
 
 ## 04
 
-- **Italiano:** Quanto costa per un giorno, per favore?
-- **Français:** Combien cela coûte-t-il pour une journée, s'il vous plaît ?
+[IT] Quanto costa per un giorno, per favore?
+[FR] Combien cela coûte-t-il pour une journée, s'il vous plaît ?
+[SP] ¿Cuánto cuesta por un día, por favor?
+[ENG] How much does it cost for one day, please?
 
 ## 05
 
-- **Italiano:** Si può fare il bagno qui?
-- **Français:** Peut-on se baigner ici ?
+[IT] Si può fare il bagno qui?
+[FR] Peut-on se baigner ici ?
+[SP] ¿Se puede nadar aquí?
+[ENG] Is swimming allowed here?
 
 ## 06
 
-- **Italiano:** C'è un bagnino?
-- **Français:** Y a-t-il un maître-nageur ?
+[IT] C'è un bagnino?
+[FR] Y a-t-il un maître-nageur ?
+[SP] ¿Hay un socorrista?
+[ENG] Is there a lifeguard?
 
 ## 07
 
-- **Italiano:** Dove sono le docce, per favore?
-- **Français:** Où sont les douches, s'il vous plaît ?
+[IT] Dove sono le docce, per favore?
+[FR] Où sont les douches, s'il vous plaît ?
+[SP] ¿Dónde están las duchas, por favor?
+[ENG] Where are the showers, please?
 
 ## 08
 
-- **Italiano:** L'acqua è molto fredda.
-- **Français:** L'eau est très froide.
+[IT] L'acqua è molto fredda.
+[FR] L'eau est très froide.
+[SP] El agua está muy fría.
+[ENG] The water is very cold.
 
 ## 09
 
-- **Italiano:** Mi indichi una zona tranquilla, per favore.
-- **Français:** Indiquez-moi un endroit calme, s'il vous plaît.
+[IT] Mi indichi una zona tranquilla, per favore.
+[FR] Indiquez-moi un endroit calme, s'il vous plaît.
+[SP] Indíqueme una zona tranquila, por favor.
+[ENG] Please show me a quiet area.
 
 ## 10
 
-- **Italiano:** Grazie per le informazioni.
-- **Français:** Merci pour les renseignements.
+[IT] Grazie per le informazioni.
+[FR] Merci pour les renseignements.
+[SP] Gracias por la información.
+[ENG] Thank you for the information.
+

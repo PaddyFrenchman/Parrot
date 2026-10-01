@@ -1,53 +1,75 @@
 # Lesson 46 — At the bank or cash machine
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Dov'è il bancomat più vicino, per favore?
-- **Français:** Où est le distributeur le plus proche, s'il vous plaît ?
+[IT] Dov'è il bancomat più vicino, per favore?
+[FR] Où est le distributeur le plus proche, s'il vous plaît ?
+[SP] ¿Dónde está el cajero automático más cercano, por favor?
+[ENG] Where is the nearest cash machine, please?
 
 ## 02
 
-- **Italiano:** Vorrei prelevare cento euro, per favore.
-- **Français:** Je voudrais retirer cent euros, s'il vous plaît.
+[IT] Vorrei prelevare cento euro, per favore.
+[FR] Je voudrais retirer cent euros, s'il vous plaît.
+[SP] Quisiera retirar cien euros, por favor.
+[ENG] I would like to withdraw one hundred euros, please.
 
 ## 03
 
-- **Italiano:** Il bancomat non funziona.
-- **Français:** Le distributeur ne fonctionne pas.
+[IT] Il bancomat non funziona.
+[FR] Le distributeur ne fonctionne pas.
+[SP] El cajero automático no funciona.
+[ENG] The cash machine is not working.
 
 ## 04
 
-- **Italiano:** La macchina ha trattenuto la mia carta.
-- **Français:** La machine a retenu ma carte.
+[IT] La macchina ha trattenuto la mia carta.
+[FR] La machine a retenu ma carte.
+[SP] La máquina se ha quedado con mi tarjeta.
+[ENG] The machine has retained my card.
 
 ## 05
 
-- **Italiano:** Può aiutarmi, per favore?
-- **Français:** Pouvez-vous m'aider, s'il vous plaît ?
+[IT] Può aiutarmi, per favore?
+[FR] Pouvez-vous m'aider, s'il vous plaît ?
+[SP] ¿Puede ayudarme, por favor?
+[ENG] Could you help me, please?
 
 ## 06
 
-- **Italiano:** Ci sono commissioni?
-- **Français:** Y a-t-il des frais ?
+[IT] Ci sono commissioni?
+[FR] Y a-t-il des frais ?
+[SP] ¿Hay comisiones?
+[ENG] Are there any fees?
 
 ## 07
 
-- **Italiano:** Vorrei cambiare questi soldi, per favore.
-- **Français:** Je voudrais changer cet argent, s'il vous plaît.
+[IT] Vorrei cambiare questi soldi, per favore.
+[FR] Je voudrais changer cet argent, s'il vous plaît.
+[SP] Quisiera cambiar este dinero, por favor.
+[ENG] I would like to exchange this money, please.
 
 ## 08
 
-- **Italiano:** Qual è il tasso di cambio, per favore?
-- **Français:** Quel est le taux de change, s'il vous plaît ?
+[IT] Qual è il tasso di cambio, per favore?
+[FR] Quel est le taux de change, s'il vous plaît ?
+[SP] ¿Cuál es el tipo de cambio, por favor?
+[ENG] What is the exchange rate, please?
 
 ## 09
 
-- **Italiano:** Vorrei una ricevuta, per favore.
-- **Français:** Je voudrais un reçu, s'il vous plaît.
+[IT] Vorrei una ricevuta, per favore.
+[FR] Je voudrais un reçu, s'il vous plaît.
+[SP] Quisiera un recibo, por favor.
+[ENG] I would like a receipt, please.
 
 ## 10
 
-- **Italiano:** Grazie per l'assistenza.
-- **Français:** Merci pour votre assistance.
+[IT] Grazie per l'assistenza.
+[FR] Merci pour votre assistance.
+[SP] Gracias por su asistencia.
+[ENG] Thank you for your assistance.
+

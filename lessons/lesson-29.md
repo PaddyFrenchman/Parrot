@@ -1,53 +1,75 @@
 # Lesson 29 — At the pharmacy
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Buongiorno, vorrei parlare con il farmacista, per favore.
-- **Français:** Bonjour, je voudrais parler au pharmacien, s'il vous plaît.
+[IT] Buongiorno, vorrei parlare con il farmacista, per favore.
+[FR] Bonjour, je voudrais parler au pharmacien, s'il vous plaît.
+[SP] Buenos días, quisiera hablar con el farmacéutico, por favor.
+[ENG] Good morning, I would like to speak to the pharmacist, please.
 
 ## 02
 
-- **Italiano:** Ho una ricetta.
-- **Français:** J'ai une ordonnance.
+[IT] Ho una ricetta.
+[FR] J'ai une ordonnance.
+[SP] Tengo una receta.
+[ENG] I have a prescription.
 
 ## 03
 
-- **Italiano:** Cerco questo medicinale.
-- **Français:** Je cherche ce médicament.
+[IT] Cerco questo medicinale.
+[FR] Je cherche ce médicament.
+[SP] Busco este medicamento.
+[ENG] I am looking for this medicine.
 
 ## 04
 
-- **Italiano:** Mi può spiegare come prenderlo, per favore?
-- **Français:** Pouvez-vous m'expliquer comment le prendre, s'il vous plaît ?
+[IT] Mi può spiegare come prenderlo, per favore?
+[FR] Pouvez-vous m'expliquer comment le prendre, s'il vous plaît ?
+[SP] ¿Puede explicarme cómo tomarlo, por favor?
+[ENG] Could you explain how to take it, please?
 
 ## 05
 
-- **Italiano:** Serve una ricetta?
-- **Français:** Faut-il une ordonnance ?
+[IT] Serve una ricetta?
+[FR] Faut-il une ordonnance ?
+[SP] ¿Hace falta una receta?
+[ENG] Is a prescription required?
 
 ## 06
 
-- **Italiano:** Ho mal di testa.
-- **Français:** J'ai mal à la tête.
+[IT] Ho mal di testa.
+[FR] J'ai mal à la tête.
+[SP] Me duele la cabeza.
+[ENG] I have a headache.
 
 ## 07
 
-- **Italiano:** Ho mal di gola.
-- **Français:** J'ai mal à la gorge.
+[IT] Ho mal di gola.
+[FR] J'ai mal à la gorge.
+[SP] Me duele la garganta.
+[ENG] I have a sore throat.
 
 ## 08
 
-- **Italiano:** Vorrei dei cerotti, per favore.
-- **Français:** Je voudrais des pansements, s'il vous plaît.
+[IT] Vorrei dei cerotti, per favore.
+[FR] Je voudrais des pansements, s'il vous plaît.
+[SP] Quisiera unas tiritas, por favor.
+[ENG] I would like some plasters, please.
 
 ## 09
 
-- **Italiano:** A che ora chiudete, per favore?
-- **Français:** À quelle heure fermez-vous, s'il vous plaît ?
+[IT] A che ora chiudete, per favore?
+[FR] À quelle heure fermez-vous, s'il vous plaît ?
+[SP] ¿A qué hora cierran, por favor?
+[ENG] What time do you close, please?
 
 ## 10
 
-- **Italiano:** Grazie per il suo aiuto.
-- **Français:** Merci pour votre aide.
+[IT] Grazie per il suo aiuto.
+[FR] Merci pour votre aide.
+[SP] Gracias por su ayuda.
+[ENG] Thank you for your help.
+

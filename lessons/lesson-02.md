@@ -1,53 +1,75 @@
 # Lesson 02 — Introducing yourself
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Mi chiamo Patrick.
-- **Français:** Je m'appelle Patrick.
+[IT] Mi chiamo Patrick.
+[FR] Je m'appelle Patrick.
+[SP] Me llamo Patrick.
+[ENG] My name is Patrick.
 
 ## 02
 
-- **Italiano:** Sono francese.
-- **Français:** Je suis français.
+[IT] Sono francese.
+[FR] Je suis français.
+[SP] Soy francés.
+[ENG] I am French.
 
 ## 03
 
-- **Italiano:** Vivo in Irlanda.
-- **Français:** Je vis en Irlande.
+[IT] Vivo in Irlanda.
+[FR] Je vis en Irlande.
+[SP] Vivo en Irlanda.
+[ENG] I live in Ireland.
 
 ## 04
 
-- **Italiano:** Vengo dalla Francia.
-- **Français:** Je viens de France.
+[IT] Vengo dalla Francia.
+[FR] Je viens de France.
+[SP] Vengo de Francia.
+[ENG] I come from France.
 
 ## 05
 
-- **Italiano:** Come si chiama, per favore?
-- **Français:** Comment vous appelez-vous, s'il vous plaît ?
+[IT] Come si chiama, per favore?
+[FR] Comment vous appelez-vous, s'il vous plaît ?
+[SP] ¿Cómo se llama, por favor?
+[ENG] What is your name, please?
 
 ## 06
 
-- **Italiano:** Piacere di conoscerla.
-- **Français:** Enchanté de faire votre connaissance.
+[IT] Piacere di conoscerla.
+[FR] Enchanté de faire votre connaissance.
+[SP] Encantado de conocerle.
+[ENG] Pleased to meet you.
 
 ## 07
 
-- **Italiano:** Parlo francese e inglese.
-- **Français:** Je parle français et anglais.
+[IT] Parlo francese e inglese.
+[FR] Je parle français et anglais.
+[SP] Hablo francés e inglés.
+[ENG] I speak French and English.
 
 ## 08
 
-- **Italiano:** Sto imparando l'italiano.
-- **Français:** J'apprends l'italien.
+[IT] Sto imparando l'italiano.
+[FR] J'apprends l'italien.
+[SP] Estoy aprendiendo italiano.
+[ENG] I am learning Italian.
 
 ## 09
 
-- **Italiano:** Sono qui in vacanza.
-- **Français:** Je suis ici en vacances.
+[IT] Sono qui in vacanza.
+[FR] Je suis ici en vacances.
+[SP] Estoy aquí de vacaciones.
+[ENG] I am here on holiday.
 
 ## 10
 
-- **Italiano:** Grazie, piacere di conoscerla.
-- **Français:** Merci, enchanté de faire votre connaissance.
+[IT] Grazie, piacere di conoscerla.
+[FR] Merci, enchanté de faire votre connaissance.
+[SP] Gracias, encantado de conocerle.
+[ENG] Thank you, pleased to meet you.
+

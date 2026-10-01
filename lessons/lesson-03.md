@@ -1,53 +1,75 @@
 # Lesson 03 — Asking how someone is
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Come sta, per favore?
-- **Français:** Comment allez-vous, s'il vous plaît ?
+[IT] Come sta, per favore?
+[FR] Comment allez-vous, s'il vous plaît ?
+[SP] ¿Cómo está, por favor?
+[ENG] How are you, please?
 
 ## 02
 
-- **Italiano:** Sto bene, grazie.
-- **Français:** Je vais bien, merci.
+[IT] Sto bene, grazie.
+[FR] Je vais bien, merci.
+[SP] Estoy bien, gracias.
+[ENG] I am well, thank you.
 
 ## 03
 
-- **Italiano:** E lei, come sta, per favore?
-- **Français:** Et vous, comment allez-vous, s'il vous plaît ?
+[IT] E lei, come sta, per favore?
+[FR] Et vous, comment allez-vous, s'il vous plaît ?
+[SP] ¿Y usted, cómo está, por favor?
+[ENG] And how are you, please?
 
 ## 04
 
-- **Italiano:** Oggi sto molto bene.
-- **Français:** Aujourd'hui, je vais très bien.
+[IT] Oggi sto molto bene.
+[FR] Aujourd'hui, je vais très bien.
+[SP] Hoy estoy muy bien.
+[ENG] I am very well today.
 
 ## 05
 
-- **Italiano:** Sono un po' stanco.
-- **Français:** Je suis un peu fatigué.
+[IT] Sono un po' stanco.
+[FR] Je suis un peu fatigué.
+[SP] Estoy un poco cansado.
+[ENG] I am a little tired.
 
 ## 06
 
-- **Italiano:** Non mi sento molto bene.
-- **Français:** Je ne me sens pas très bien.
+[IT] Non mi sento molto bene.
+[FR] Je ne me sens pas très bien.
+[SP] No me siento muy bien.
+[ENG] I do not feel very well.
 
 ## 07
 
-- **Italiano:** Come va la sua giornata, per favore?
-- **Français:** Comment se passe votre journée, s'il vous plaît ?
+[IT] Come va la sua giornata, per favore?
+[FR] Comment se passe votre journée, s'il vous plaît ?
+[SP] ¿Cómo va su día, por favor?
+[ENG] How is your day going, please?
 
 ## 08
 
-- **Italiano:** Va tutto bene.
-- **Français:** Tout va bien.
+[IT] Va tutto bene.
+[FR] Tout va bien.
+[SP] Todo va bien.
+[ENG] Everything is fine.
 
 ## 09
 
-- **Italiano:** Sono contento di vederla.
-- **Français:** Je suis heureux de vous voir.
+[IT] Sono contento di vederla.
+[FR] Je suis heureux de vous voir.
+[SP] Me alegro de verle.
+[ENG] I am happy to see you.
 
 ## 10
 
-- **Italiano:** Grazie per aver chiesto.
-- **Français:** Merci d'avoir demandé.
+[IT] Grazie per aver chiesto.
+[FR] Merci d'avoir demandé.
+[SP] Gracias por preguntar.
+[ENG] Thank you for asking.
+

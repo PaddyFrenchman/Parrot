@@ -1,53 +1,75 @@
 # Lesson 23 — Dietary preferences and food allergies
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Sono allergico alle arachidi.
-- **Français:** Je suis allergique aux cacahuètes.
+[IT] Sono allergico alle arachidi.
+[FR] Je suis allergique aux cacahuètes.
+[SP] Soy alérgico a los cacahuetes.
+[ENG] I am allergic to peanuts.
 
 ## 02
 
-- **Italiano:** Sono allergico al latte.
-- **Français:** Je suis allergique au lait.
+[IT] Sono allergico al latte.
+[FR] Je suis allergique au lait.
+[SP] Soy alérgico a la leche.
+[ENG] I am allergic to milk.
 
 ## 03
 
-- **Italiano:** Non mangio carne.
-- **Français:** Je ne mange pas de viande.
+[IT] Non mangio carne.
+[FR] Je ne mange pas de viande.
+[SP] No como carne.
+[ENG] I do not eat meat.
 
 ## 04
 
-- **Italiano:** Vorrei un piatto vegetariano, per favore.
-- **Français:** Je voudrais un plat végétarien, s'il vous plaît.
+[IT] Vorrei un piatto vegetariano, per favore.
+[FR] Je voudrais un plat végétarien, s'il vous plaît.
+[SP] Quisiera un plato vegetariano, por favor.
+[ENG] I would like a vegetarian dish, please.
 
 ## 05
 
-- **Italiano:** Questo piatto contiene uova?
-- **Français:** Ce plat contient-il des œufs ?
+[IT] Questo piatto contiene uova?
+[FR] Ce plat contient-il des œufs ?
+[SP] ¿Este plato contiene huevos?
+[ENG] Does this dish contain eggs?
 
 ## 06
 
-- **Italiano:** Questo piatto contiene glutine?
-- **Français:** Ce plat contient-il du gluten ?
+[IT] Questo piatto contiene glutine?
+[FR] Ce plat contient-il du gluten ?
+[SP] ¿Este plato contiene gluten?
+[ENG] Does this dish contain gluten?
 
 ## 07
 
-- **Italiano:** Può controllare gli ingredienti, per favore?
-- **Français:** Pouvez-vous vérifier les ingrédients, s'il vous plaît ?
+[IT] Può controllare gli ingredienti, per favore?
+[FR] Pouvez-vous vérifier les ingrédients, s'il vous plaît ?
+[SP] ¿Puede comprobar los ingredientes, por favor?
+[ENG] Could you check the ingredients, please?
 
 ## 08
 
-- **Italiano:** Senza formaggio, per favore.
-- **Français:** Sans fromage, s'il vous plaît.
+[IT] Senza formaggio, per favore.
+[FR] Sans fromage, s'il vous plaît.
+[SP] Sin queso, por favor.
+[ENG] No cheese, please.
 
 ## 09
 
-- **Italiano:** Vorrei qualcosa di poco piccante, per favore.
-- **Français:** Je voudrais quelque chose de peu épicé, s'il vous plaît.
+[IT] Vorrei qualcosa di poco piccante, per favore.
+[FR] Je voudrais quelque chose de peu épicé, s'il vous plaît.
+[SP] Quisiera algo poco picante, por favor.
+[ENG] I would like something mildly spiced, please.
 
 ## 10
 
-- **Italiano:** Grazie per l'attenzione.
-- **Français:** Merci pour votre attention.
+[IT] Grazie per l'attenzione.
+[FR] Merci pour votre attention.
+[SP] Gracias por su atención.
+[ENG] Thank you for your attention.
+

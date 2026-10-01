@@ -1,53 +1,75 @@
 # Lesson 01 — Greetings and polite expressions
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Buongiorno.
-- **Français:** Bonjour.
+[IT] Buongiorno.
+[FR] Bonjour.
+[SP] Buenos días.
+[ENG] Good morning.
 
 ## 02
 
-- **Italiano:** Buonasera.
-- **Français:** Bonsoir.
+[IT] Buonasera.
+[FR] Bonsoir.
+[SP] Buenas tardes.
+[ENG] Good evening.
 
 ## 03
 
-- **Italiano:** Buonanotte.
-- **Français:** Bonne nuit.
+[IT] Buonanotte.
+[FR] Bonne nuit.
+[SP] Buenas noches.
+[ENG] Good night.
 
 ## 04
 
-- **Italiano:** Arrivederci.
-- **Français:** Au revoir.
+[IT] Arrivederci.
+[FR] Au revoir.
+[SP] Adiós.
+[ENG] Goodbye.
 
 ## 05
 
-- **Italiano:** Grazie mille.
-- **Français:** Merci beaucoup.
+[IT] Grazie mille.
+[FR] Merci beaucoup.
+[SP] Muchas gracias.
+[ENG] Thank you very much.
 
 ## 06
 
-- **Italiano:** Prego, si accomodi.
-- **Français:** Je vous en prie, installez-vous.
+[IT] Prego, si accomodi.
+[FR] Je vous en prie, installez-vous.
+[SP] Por favor, tome asiento.
+[ENG] Please, have a seat.
 
 ## 07
 
-- **Italiano:** Per favore, mi aiuti.
-- **Français:** S'il vous plaît, aidez-moi.
+[IT] Per favore, mi aiuti.
+[FR] S'il vous plaît, aidez-moi.
+[SP] Por favor, ayúdeme.
+[ENG] Please help me.
 
 ## 08
 
-- **Italiano:** Mi scusi.
-- **Français:** Excusez-moi.
+[IT] Mi scusi.
+[FR] Excusez-moi.
+[SP] Disculpe.
+[ENG] Excuse me.
 
 ## 09
 
-- **Italiano:** Non si preoccupi.
-- **Français:** Ne vous inquiétez pas.
+[IT] Non si preoccupi.
+[FR] Ne vous inquiétez pas.
+[SP] No se preocupe.
+[ENG] Do not worry.
 
 ## 10
 
-- **Italiano:** Le auguro una buona giornata.
-- **Français:** Je vous souhaite une bonne journée.
+[IT] Le auguro una buona giornata.
+[FR] Je vous souhaite une bonne journée.
+[SP] Le deseo un buen día.
+[ENG] I wish you a pleasant day.
+

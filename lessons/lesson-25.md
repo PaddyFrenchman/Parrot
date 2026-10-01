@@ -1,53 +1,75 @@
 # Lesson 25 — Shopping at the supermarket
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Mi scusi, dove sono le uova?
-- **Français:** Excusez-moi, où sont les œufs ?
+[IT] Mi scusi, dove sono le uova?
+[FR] Excusez-moi, où sont les œufs ?
+[SP] Disculpe, ¿dónde están los huevos?
+[ENG] Excuse me, where are the eggs?
 
 ## 02
 
-- **Italiano:** Dov'è il latte, per favore?
-- **Français:** Où est le lait, s'il vous plaît ?
+[IT] Dov'è il latte, per favore?
+[FR] Où est le lait, s'il vous plaît ?
+[SP] ¿Dónde está la leche, por favor?
+[ENG] Where is the milk, please?
 
 ## 03
 
-- **Italiano:** Cerco dell'olio d'oliva.
-- **Français:** Je cherche de l'huile d'olive.
+[IT] Cerco dell'olio d'oliva.
+[FR] Je cherche de l'huile d'olive.
+[SP] Busco aceite de oliva.
+[ENG] I am looking for olive oil.
 
 ## 04
 
-- **Italiano:** Avete acqua naturale, per favore?
-- **Français:** Avez-vous de l'eau plate, s'il vous plaît ?
+[IT] Avete acqua naturale, per favore?
+[FR] Avez-vous de l'eau plate, s'il vous plaît ?
+[SP] ¿Tienen agua sin gas, por favor?
+[ENG] Do you have still water, please?
 
 ## 05
 
-- **Italiano:** Vorrei una borsa, per favore.
-- **Français:** Je voudrais un sac, s'il vous plaît.
+[IT] Vorrei una borsa, per favore.
+[FR] Je voudrais un sac, s'il vous plaît.
+[SP] Quisiera una bolsa, por favor.
+[ENG] I would like a bag, please.
 
 ## 06
 
-- **Italiano:** Questo prodotto è in offerta?
-- **Français:** Ce produit est-il en promotion ?
+[IT] Questo prodotto è in offerta?
+[FR] Ce produit est-il en promotion ?
+[SP] ¿Este producto está en oferta?
+[ENG] Is this product on special offer?
 
 ## 07
 
-- **Italiano:** Qual è la data di scadenza, per favore?
-- **Français:** Quelle est la date limite, s'il vous plaît ?
+[IT] Qual è la data di scadenza, per favore?
+[FR] Quelle est la date limite, s'il vous plaît ?
+[SP] ¿Cuál es la fecha de caducidad, por favor?
+[ENG] What is the expiry date, please?
 
 ## 08
 
-- **Italiano:** Dove sono le casse, per favore?
-- **Français:** Où sont les caisses, s'il vous plaît ?
+[IT] Dove sono le casse, per favore?
+[FR] Où sont les caisses, s'il vous plaît ?
+[SP] ¿Dónde están las cajas, por favor?
+[ENG] Where are the checkouts, please?
 
 ## 09
 
-- **Italiano:** Posso pagare qui, per favore?
-- **Français:** Puis-je payer ici, s'il vous plaît ?
+[IT] Posso pagare qui, per favore?
+[FR] Puis-je payer ici, s'il vous plaît ?
+[SP] ¿Puedo pagar aquí, por favor?
+[ENG] May I pay here, please?
 
 ## 10
 
-- **Italiano:** Grazie, buona giornata.
-- **Français:** Merci, bonne journée.
+[IT] Grazie, buona giornata.
+[FR] Merci, bonne journée.
+[SP] Gracias, que tenga un buen día.
+[ENG] Thank you, have a good day.
+

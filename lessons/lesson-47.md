@@ -1,53 +1,75 @@
 # Lesson 47 — Describing a problem and making a complaint
 
-Target language: Italian. Learner language: French.
+Languages: [IT] Italiano, [FR] Français, [SP] Español, [ENG] English.
+Italian target sentences with French, Spanish, and English translations. Polite/formal address.
 
 ## 01
 
-- **Italiano:** Mi scusi, c'è un problema.
-- **Français:** Excusez-moi, il y a un problème.
+[IT] Mi scusi, c'è un problema.
+[FR] Excusez-moi, il y a un problème.
+[SP] Disculpe, hay un problema.
+[ENG] Excuse me, there is a problem.
 
 ## 02
 
-- **Italiano:** Questo prodotto non funziona.
-- **Français:** Ce produit ne fonctionne pas.
+[IT] Questo prodotto non funziona.
+[FR] Ce produit ne fonctionne pas.
+[SP] Este producto no funciona.
+[ENG] This product does not work.
 
 ## 03
 
-- **Italiano:** Ho ricevuto un articolo diverso.
-- **Français:** J'ai reçu un article différent.
+[IT] Ho ricevuto un articolo diverso.
+[FR] J'ai reçu un article différent.
+[SP] He recibido un artículo diferente.
+[ENG] I received a different item.
 
 ## 04
 
-- **Italiano:** Manca una parte dell'ordine.
-- **Français:** Il manque une partie de la commande.
+[IT] Manca una parte dell'ordine.
+[FR] Il manque une partie de la commande.
+[SP] Falta una parte del pedido.
+[ENG] Part of the order is missing.
 
 ## 05
 
-- **Italiano:** Può controllare, per favore?
-- **Français:** Pouvez-vous vérifier, s'il vous plaît ?
+[IT] Può controllare, per favore?
+[FR] Pouvez-vous vérifier, s'il vous plaît ?
+[SP] ¿Puede comprobarlo, por favor?
+[ENG] Could you check, please?
 
 ## 06
 
-- **Italiano:** Vorrei parlare con un responsabile, per favore.
-- **Français:** Je voudrais parler à un responsable, s'il vous plaît.
+[IT] Vorrei parlare con un responsabile, per favore.
+[FR] Je voudrais parler à un responsable, s'il vous plaît.
+[SP] Quisiera hablar con un responsable, por favor.
+[ENG] I would like to speak to a manager, please.
 
 ## 07
 
-- **Italiano:** Può propormi una soluzione, per favore?
-- **Français:** Pouvez-vous me proposer une solution, s'il vous plaît ?
+[IT] Può propormi una soluzione, per favore?
+[FR] Pouvez-vous me proposer une solution, s'il vous plaît ?
+[SP] ¿Puede proponerme una solución, por favor?
+[ENG] Could you suggest a solution, please?
 
 ## 08
 
-- **Italiano:** Vorrei un rimborso, per favore.
-- **Français:** Je voudrais un remboursement, s'il vous plaît.
+[IT] Vorrei un rimborso, per favore.
+[FR] Je voudrais un remboursement, s'il vous plaît.
+[SP] Quisiera un reembolso, por favor.
+[ENG] I would like a refund, please.
 
 ## 09
 
-- **Italiano:** Ecco la ricevuta.
-- **Français:** Voici le reçu.
+[IT] Ecco la ricevuta.
+[FR] Voici le reçu.
+[SP] Aquí tiene el recibo.
+[ENG] Here is the receipt.
 
 ## 10
 
-- **Italiano:** Grazie per aver risolto il problema.
-- **Français:** Merci d'avoir résolu le problème.
+[IT] Grazie per aver risolto il problema.
+[FR] Merci d'avoir résolu le problème.
+[SP] Gracias por resolver el problema.
+[ENG] Thank you for resolving the problem.
+
